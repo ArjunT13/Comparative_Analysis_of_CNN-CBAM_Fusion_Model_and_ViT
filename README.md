@@ -59,13 +59,14 @@ Following table displays the obtained ROC curves along with CI.
 
 ## Reference
 If you use this codebase or find our work helpful in your research, please cite:
-
+```
 @article{thakur2025joint,
-  title={Joint fusion of EHR and ECG data using attention-based CNN and ViT for predicting adverse clinical endpoints in percutaneous coronary intervention patients},
-  author={Thakur, Arjun and Agasthi, Pradyumna and Chao, Chieh-Ju and Farina, Juan Maria and Holmes, David R and Fortuin, David and Ayoub, Chadi and Arsanjani, Reza and Banerjee, Imon},
-  journal={Computers in Biology and Medicine},
-  volume={189},
-  pages={109966},
-  year={2025},
-  publisher={Elsevier}
+  title = {Joint fusion of EHR and ECG data using attention-based CNN and ViT for predicting adverse clinical endpoints in percutaneous coronary intervention patients},
+  author = {Thakur, Arjun and Agasthi, Pradyumna and Chao, Chieh-Ju and Farina, Juan Maria and Holmes, David R and Fortuin, David and Ayoub, Chadi and Arsanjani, Reza and Banerjee, Imon},
+  journal = {Computers in Biology and Medicine},
+  volume = {189},
+  pages = {109966},
+  year = {2025},
+  publisher = {Elsevier}
 }
+```
